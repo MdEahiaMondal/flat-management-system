@@ -12,13 +12,13 @@ control.
 - **Bill Management**: Create, track, and manage bills with categories
 - **Email Notifications**: Automated notifications for bill creation and payments
 - **Due Management**: Track overdue bills and carry forward dues
-- **Responsive UI**: Bootstrap-based responsive interface
+- **Responsive UI**: tailwind-based responsive interface
 
 ## Tech Stack
 
-- **Backend**: Laravel 10.x
+- **Backend**: Laravel 12.x
 - **Database**: MySQL 8.0+
-- **Frontend**: Bootstrap 5.3, Font Awesome
+- **Frontend**: Tailwind, Font Awesome
 - **Email**: Laravel Mail with queue support
 - **Authentication**: Laravel Breeze
 - **Authorization**: Spatie Laravel Permission
@@ -35,7 +35,7 @@ control.
 ### Step 1: Clone Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/MdEahiaMondal/flat-management-system.git
 cd flat-management-system
 ```
 
