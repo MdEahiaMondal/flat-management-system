@@ -1,0 +1,43 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class Tenant extends Model
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'user_id',
+        'building_id',
+        'flat_id',
+        'move_in_date',
+        'move_out_date',
+        'status',
+    ];
+
+    protected function casts(): array
+    {
+        return [
+            'move_in_date' => 'date',
+            'move_out_date' => 'date',
+        ];
+    }
+
+    public function user()
+    {
+        return $this->belongsTo(User::class);
+    }
+
+    public function building()
+    {
+        return $this->belongsTo(Building::class);
+    }
+
+    public function flat()
+    {
+        return $this->belongsTo(Flat::class);
+    }
+}
